@@ -8,6 +8,17 @@ The project aims to identify and display the top three students based on their q
 
 The main objective is to demonstrate the practical application of the Divide and Conquer technique in sorting data efficiently.
 
+## 👥 Team Members
+
+This project was developed collaboratively as part of our academic microproject.
+
+- Team Member 1: [MUHAMMED SHADIL P]
+- Team Member 2: [MUHAMMED SAVAD AM]
+- Team Member 3: [NEHREERA]
+- Team Member 4: [SAKSHI]
+- Team Member 5: [MUHAMMED SHAJAL K]
+- Team Member 6: [MOHAMMED NABEEL K]
+
 ## 🎯 Problem Statement
 
 A department conducts a short quiz and wants to announce the three students who achieved the highest scores.
@@ -141,17 +152,6 @@ Through this microproject, we learned:
 - How to sort records based on a particular value.
 - How to handle students with equal quiz scores.
 - How to analyze the time and space complexity of an algorithm.
-
-## 👥 Team Members
-
-This project was developed collaboratively as part of our academic microproject.
-
-- Team Member 1: [MUHAMMED SHADIL P]
-- Team Member 2: [MUHAMMED SAVAD AM]
-- Team Member 3: [NEHREERA]
-- Team Member 4: [SAKSHI]
-- Team Member 5: [MUHAMMED SHAJAL K]
-- Team Member 6: [MOHAMMED NABEEL K]
 
 ## 🎓 Academic Details
 
