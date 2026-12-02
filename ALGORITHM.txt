@@ -1,0 +1,43 @@
+### **Algorithm: Find Top Three Quiz Scorers Using Merge Sort**
+
+**MERGE_SORT(students)**
+
+1. Start.
+2. Check whether the length of the students list is less than or equal to 1.
+3. If yes, return the students list.
+4. Find the middle position of the list.
+5. Divide the list into two halves: left and right.
+6. Recursively apply MERGE_SORT to the left half.
+7. Recursively apply MERGE_SORT to the right half.
+8. Call MERGE(left, right).
+9. Return the sorted list.
+
+**MERGE(left, right)**
+
+10. Create an empty result list.
+11. Initialize `i = 0` and `j = 0`.
+12. Compare the scores of the first elements of both lists.
+13. If the left score is greater than or equal to the right score, add the left element to the result list and increment `i`.
+14. Otherwise, add the right element to the result list and increment `j`.
+15. Repeat steps 12–14 until one of the lists becomes empty.
+16. Add the remaining elements of the left list to the result list.
+17. Add the remaining elements of the right list to the result list.
+18. Return the result list.
+
+**MAIN PROGRAM**
+
+19. Start.
+20. Create an empty students list.
+21. Read the number of students `n`.
+22. If `n` is less than 3, display "Please enter at least three students."
+23. Otherwise, repeat the following steps for each student:
+
+- Read the student's name.
+- Read the student's quiz score.
+- Store the name and score as a pair in the students list.
+
+24. Call MERGE_SORT(students).
+25. Store the sorted list in `sorted_students`.
+26. Display the heading "Top Three Quiz Scorers".
+27. Display the names and scores of the first three students from the sorted list.
+28. Stop.
