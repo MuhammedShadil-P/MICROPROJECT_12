@@ -1,174 +1,179 @@
-# 🏆 Top Three Quiz Scorers Using Merge Sort
+📌 About the Project
 
-## 📌 Project Overview
+Top Three Quiz Scorers Using Merge Sort is a Python-based microproject developed as part of the Algorithmic Thinking with Python course.
 
-This project is developed as part of **Microproject 12: Top Three Quiz Scorers Using Merge Sort** for the subject *Algorithmic Thinking with Python*.
+The project aims to identify the three highest-scoring students from a quiz by applying the Merge Sort algorithm.
 
-The project aims to identify and display the top three students based on their quiz scores. The program accepts student names and their corresponding quiz scores, sorts the records in descending order using the **Merge Sort algorithm**, and displays the three highest-scoring students.
+Instead of relying on built-in sorting functions, the program demonstrates the logic of a divide-and-conquer sorting technique and its practical application to student score management.
 
-The main objective is to demonstrate the practical application of the Divide and Conquer technique in sorting data efficiently.
+The project combines algorithmic concepts with a simple real-world scenario, making it useful for understanding sorting, recursion, and data organization.
+🎯 Objectives
 
-## 👥 Team Members
+    Apply the Merge Sort algorithm to a practical problem.
 
-This project was developed collaboratively as part of our academic microproject.
+    Sort student quiz scores in descending order.
 
-- Team Member 1: [MUHAMMED SHADIL P]
-- Team Member 2: [MUHAMMED SAVAD AM]
-- Team Member 3: [NEHREERA]
-- Team Member 4: [SAKSHI]
-- Team Member 5: [MUHAMMED SHAJAL K]
-- Team Member 6: [MOHAMMED NABEEL K]
+    Identify and display the top three performers.
 
-## 🎯 Problem Statement
+    Understand the divide-and-conquer approach.
 
-A department conducts a short quiz and wants to announce the three students who achieved the highest scores.
+    Analyze the time and space complexity of an algorithm.
 
-The student records are initially entered in an unsorted order. The program must arrange these records in descending order according to their scores and display the top three students.
+    Strengthen Python programming and problem-solving skills.
 
-If two or more students have the same score, their original input order is maintained.
+✨ Key Features
 
-## 🚀 Features
+    Merge Sort Implementation — Uses the Merge Sort algorithm to organize student scores.
 
-- Accepts the number of students as input.
-- Takes each student's name and quiz score.
-- Uses the Merge Sort algorithm to sort student records.
-- Sorts scores in descending order (highest to lowest).
-- Displays the top three quiz scorers.
-- Maintains the original input order when students have equal scores.
-- Ensures that at least three student records are entered.
+    Top Three Selection — Identifies the highest-scoring students after sorting.
 
-## 🛠️ Technologies Used
+    Student Data Management — Works with student names and quiz scores.
 
-- **Programming Language:** Python
-- **Algorithm:** Merge Sort
-- **Problem-Solving Strategy:** Divide and Conquer
-- **Data Structure:** Lists and Tuples
+    Descending Order Sorting — Displays students from highest to lowest score.
 
-## ⚙️ How the Program Works
+    Algorithmic Approach — Demonstrates recursion and divide-and-conquer.
+
+    Educational Design — Suitable for learning and demonstrating fundamental algorithms.
+
+⚙️ How It Works
 
 The program follows these steps:
 
-1. Accepts the number of students.
-2. Checks whether at least three students are entered.
-3. Collects each student's name and quiz score.
-4. Stores the records as tuples in a list.
-5. Divides the list into two smaller halves.
-6. Recursively sorts both halves using Merge Sort.
-7. Merges the sorted halves in descending order of scores.
-8. Displays the top three students with their scores.
+    Accepts student names and their corresponding quiz scores.
 
-## 🧠 Algorithm: Merge Sort
+    Stores the student information in a suitable data structure.
 
-Merge Sort is a Divide and Conquer sorting algorithm.
+    Divides the list into smaller sublists using Merge Sort.
 
-It works in three main stages:
+    Recursively sorts the sublists.
 
-**1. Divide**
+    Merges the sorted sublists into a single sorted list.
 
-The list of student records is divided into two halves until each sublist contains one or zero elements.
+    Arranges the students in descending order of their scores.
 
-**2. Conquer**
+    Displays the top three quiz scorers.
 
-Each smaller sublist is recursively sorted.
+Algorithm: Merge Sort
 
-**3. Merge**
+Merge Sort is a divide-and-conquer sorting algorithm.
 
-The sorted sublists are combined into a single sorted list by comparing student scores.
+It works by:
 
-In this project, the comparison is performed using:
+    Divide: Splitting the list into two halves.
 
-```python
-if left[i][1] >= right[j][1]:
-```
+    Conquer: Recursively sorting both halves.
 
-This ensures that students with higher scores appear first. When scores are equal, the student appearing earlier in the original input is retained first.
+    Combine: Merging the sorted halves into one ordered list.
 
+This approach provides efficient sorting performance, even for larger datasets.
+🧠 Algorithm Complexity
+Complexity	Value
+Best Case Time Complexity	O(n log n)
+Average Case Time Complexity	O(n log n)
+Worst Case Time Complexity	O(n log n)
+Auxiliary Space Complexity	O(n)
 
-## 📥 Sample Input
+Where n represents the number of students.
+🚀 Getting Started
 
-```text
-Enter number of students: 5
+Follow these steps to run the project on your local machine.
+Prerequisites
 
-Enter student name: Anu
-Enter quiz score: 18
+    Python 3.x
 
-Enter student name: Binu
-Enter quiz score: 25
+    A code editor such as VS Code, PyCharm, or any Python-compatible editor
 
-Enter student name: Ciya
-Enter quiz score: 21
+Installation
 
-Enter student name: Dinu
-Enter quiz score: 25
+1. Clone the repository
 
-Enter student name: Esha
-Enter quiz score: 16
-```
+git clone https://github.com/MuhammedShadil-P/MICROPROJECT_12.git
 
-## 📤 Sample Output
+2. Navigate to the project directory
 
-```text
+cd MICROPROJECT_12
+
+3. Run the Python program
+
+python "MICROPROJECT_12 GROUP_5.py"
+
+If your system uses Python 3 through the python3 command:
+
+python3 "MICROPROJECT_12 GROUP_5.py"
+
+📂 Project Structure
+
+MICROPROJECT_12/
+│
+├── MICROPROJECT_12 GROUP_5.py
+│   └── Main Python implementation
+│
+├── Microproject12_MergeSort.pdf
+│   └── Project documentation and report
+│
+├── ALGORITHM.txt
+│   └── Algorithm description
+│
+├── PSEDOCODE.txt
+│   └── Program pseudocode
+│
+├── merge_sort_flowcharts.pdf
+│   └── Algorithm flowcharts
+│
+└── README.md
+    └── Project overview and documentation
+
+📊 Sample Output
+
+The program sorts the student records according to quiz scores and displays the top three performers.
+
 Top Three Quiz Scorers
 ----------------------
-Binu - 25.0
-Dinu - 25.0
-Ciya - 21.0
-```
+1. Student Name — Score
+2. Student Name — Score
+3. Student Name — Score
 
-Since Binu and Dinu have the same score, their original input order is maintained.
+Note: The output format and student details depend on the input provided to the program.
+🛠️ Technologies Used
+Technology	Purpose
+Python	Programming language
+Merge Sort	Sorting algorithm
+Recursion	Dividing and sorting sublists
+Divide and Conquer	Algorithmic strategy
+📚 Learning Outcomes
 
-## 🧪 Test Cases
+Through this project, we gained practical understanding of:
 
-| Test Case | Input Condition | Expected Result |
-|---|---|---|
-| Normal Case | Four or more students with different scores | Displays the top three scorers |
-| Equal Scores | Two or more students have equal scores | Maintains original input order for ties |
-| Boundary Case | Exactly three students | Displays all three students |
-| Invalid Case | Fewer than three students | Displays an error message |
-| Reverse Order | Scores entered from highest to lowest | Correctly displays the top three |
-| Unsorted Order | Scores entered in random order | Sorts and displays the correct ranking |
+    Implementing sorting algorithms in Python.
 
-## ⏱️ Time and Space Complexity
+    Applying the divide-and-conquer technique.
 
-Merge Sort has the following complexity:
+    Understanding recursive function calls.
 
-| Complexity | Value | Description |
-|---|---|---|
-| Best Case | O(n log n) | Dividing and merging the records |
-| Average Case | O(n log n) | Sorting records in general |
-| Worst Case | O(n log n) | Sorting records in any input order |
-| Space Complexity | O(n) | Additional space for merging and list slicing |
+    Managing and organizing student records.
 
-Here, **n** represents the number of students.
+    Evaluating algorithm efficiency.
 
-## 📚 Learning Outcomes
+    Translating a real-world problem into a computational solution.
 
-Through this microproject, we learned:
+👥 Project Team
 
-- How to implement the Merge Sort algorithm using Python.
-- How the Divide and Conquer strategy works.
-- How to use recursion for sorting.
-- How to store related information using tuples and lists.
-- How to sort records based on a particular value.
-- How to handle students with equal quiz scores.
-- How to analyze the time and space complexity of an algorithm.
+Group 5
 
-## 🎓 Academic Details
+Developed as part of the Algorithmic Thinking with Python academic microproject.
+📄 Project Documentation
 
-- **Institution:** MEA Engineering College
-- **Department:** Computer Science and Engineering
-- **Subject:** Algorithmic Thinking with Python
-- **Course Code:** UCEST105
-- **Microproject:** 12 – Top Three Quiz Scorers Using Merge Sort
+The repository includes supporting academic documentation:
 
-## 🏁 Conclusion
+    Project Report
 
-This project demonstrates how the Merge Sort algorithm can be used to solve a practical ranking problem efficiently.
+    Algorithm
 
-By applying the Divide and Conquer strategy, the program successfully sorts student records in descending order and identifies the top three quiz scorers while maintaining the original order of students with equal scores.
+    Pseudocode
 
-The project helped us understand the importance of sorting algorithms, recursion, and efficient problem-solving techniques in Python.
+    Flowcharts
 
----
+These resources explain the design, logic, and implementation of the project.
+⭐ Acknowledgement
 
-**Developed with Python by our team ❤️**
+This project was developed as an academic exercise to explore the practical implementation of fundamental algorithms using Python.
