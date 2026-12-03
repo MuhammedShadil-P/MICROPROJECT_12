@@ -1,66 +1,78 @@
 1. MERGE_SORT(students)
 BEGIN
-    IF length(students) <= 1 THEN
-        RETURN students
+IF length(students) <= 1 THEN
+RETURN students
+END IF
+
+mid = length(students) // 2
+
+left = MERGE_SORT(students[0:mid])
+right = MERGE_SORT(students[mid:end])
+
+RETURN MERGE(left, right)
+END
+
+2. MERGE(left, right)
+BEGIN
+Create an empty result list
+
+Set i = 0
+Set j = 0
+
+WHILE i < length(left) AND j < length(right) DO
+
+    IF left[i].score >= right[j].score THEN
+        Append left[i] to result
+        i = i + 1
+    ELSE
+        Append right[j] to result
+        j = j + 1
     END IF
 
-    mid = length(students) // 2
+END WHILE
 
-    left = MERGE_SORT(students[0:mid])
-    right = MERGE_SORT(students[mid:end])
+WHILE i < length(left) DO
+    Append left[i] to result
+    i = i + 1
+END WHILE
 
-    RETURN MERGE(left, right)
+WHILE j < length(right) DO
+    Append right[j] to result
+    j = j + 1
+END WHILE
+
+RETURN result
 END
-MERGE(left, right)
-BEGIN
-    Create an empty result list
-    Set i = 0
-    Set j = 0
 
-    WHILE i < length(left) AND j < length(right) DO
-
-        IF left[i].score >= right[j].score THEN
-            Append left[i] to result
-            i = i + 1
-        ELSE
-            Append right[j] to result
-            j = j + 1
-        END IF
-
-    END WHILE
-
-    Append remaining elements of left to result
-    Append remaining elements of right to result
-
-    RETURN result
-END
 3. MAIN PROGRAM
 BEGIN
-    Create an empty students list
+Create an empty students list
 
-    Read number of students n
+Read number of students n
 
-    IF n < 3 THEN
-        Display "Please enter at least three students."
+IF n < 3 THEN
+    Display "Please enter at least three students."
 
-    ELSE
-        FOR i = 1 TO n DO
-            Read student name
-            Read quiz score
-            Store (name, score) in students
-        END FOR
+ELSE
+    FOR i = 1 TO n DO
+        Read student name
+        Read quiz score
 
-        sorted_students = MERGE_SORT(students)
+        Store (name, score) in students
+    END FOR
 
-        Display "Top Three Quiz Scorers"
-        Display "----------------------"
+    sorted_students = MERGE_SORT(students)
 
-        FOR i = 0 TO 2 DO
-            Display sorted_students[i].name
-            Display sorted_students[i].score
-        END FOR
+    Display "Top Three Quiz Scorers"
+    Display "----------------------"
 
-    END IF
+    FOR i = 0 TO 2 DO
+        Display sorted_students[i].name
+        Display sorted_students[i].score
+    END FOR
 
+END IF
 STOP
 END
+
+
